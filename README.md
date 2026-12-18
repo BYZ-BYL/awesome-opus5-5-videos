@@ -1,3 +1,8 @@
+<div align="center">
+  <strong>⚠️ Unofficial fork / shortcut — not the original author. All credit to the original project.</strong><br>
+  <strong>⚠️ 非官方 Fork / 快捷方式，本人非原作者，一切成果归原作者所有。</strong>
+</div>
+
 # Awesome Opus 5.5 Videos
 
 <a href="https://skillry.dev/ai-videos/opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos"><img src="https://media.skillry.dev/opus-5-5/_readme/mosaic.fc36404ce3.webp" alt="A wall of videos made with Claude Opus 5.5: games, 3D scenes, explainers and motion graphics" width="100%"></a>
